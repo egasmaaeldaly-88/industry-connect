@@ -1,0 +1,78 @@
+/* Design tokens. Green and gold theme (STEP_04, layout STEP_05). Colors are defined only here. */
+:root {
+  /* Colors: the whole palette. One green, one gold, nothing else (STEP_04). */
+  --color-green: #3f5855;
+  --color-gold: #c99c33;
+  --color-bg: #e2eceb;
+  --color-surface: #ffffff;
+  --color-text: #1e2b29;
+  --color-text-muted: #4f605d;
+  --color-danger: #b3261e;
+
+  /* Roles (use these in components, not the raw values above) */
+  --color-on-green: #ffffff; /* text on green */
+  --color-on-gold: var(--color-text); /* text on gold */
+  --color-link: var(--color-green);
+  --color-primary: var(--color-gold); /* main buttons */
+  --color-primary-contrast: var(--color-on-gold);
+  --color-whatsapp: var(--color-green);
+  --color-whatsapp-contrast: var(--color-on-green);
+  --color-header-bg: var(--color-green);
+  --color-header-text: var(--color-on-green);
+  --color-accent: var(--color-gold);
+  --color-outline: var(--color-green); /* chip, search field and secondary button outlines */
+  --color-focus: var(--color-text);
+  --color-focus-on-green: var(--color-gold);
+  --color-notice-bg: var(--color-gold);
+  --color-notice-text: var(--color-on-gold);
+
+  /* Typography: Cairo (self-hosted, see main.tsx) with system fallbacks */
+  --font-family: 'Cairo', 'Segoe UI', Tahoma, 'Noto Sans Arabic', 'Noto Naskh Arabic', Arial,
+    sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-md: 1.125rem;
+  --font-size-lg: 1.375rem;
+  --font-size-xl: 1.75rem;
+  --line-height-base: 1.7;
+  --line-height-tight: 1.3;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  /* Shape */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.75rem;
+  --radius-pill: 999px;
+  --border-width: 1px;
+
+  /* Layout */
+  --tap-min: 44px;
+  --tap-prominent: 52px;
+  --container-max: 72rem;
+  --header-h: 3.75rem;
+  --panel-w: 17.5rem;
+  --nav-item-h: 3.25rem;
+  --nav-pad: 1.5rem; /* room above and below the list for the curves of the active item */
+  --curve: 1.5rem;
+  --drawer-hidden-x: -105%;
+
+  /* Motion (all of it is switched off for prefers-reduced-motion in index.css) */
+  --motion-fast: 0.18s;
+  --motion-base: 0.3s;
+  --motion-slide: 0.4s;
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* In right-to-left the drawer comes from the right. */
+:root[dir='rtl'] {
+  --drawer-hidden-x: 105%;
+}

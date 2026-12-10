@@ -1,0 +1,6 @@
+id,name,sector,description,products,services,hall,booth,website,phone,whatsapp,logo,publish,name_en,sector_en,description_en,products_en,services_en
+sample-en-01,شركة تجريبية ١,الصناعات الغذائية,بيانات وهمية للاختبار فقط.,عصائر طبيعية; معلبات,تعبئة حسب الطلب,1,A-01,https://example.com/test-1,+10000000000,+10000000000,,yes,Test Company 1,Food & Beverage,Fictional test data only.,Natural juices; Canned food,Custom filling
+sample-en-02,شركة تجريبية ٢,الصناعات الغذائيه,بيانات وهمية للاختبار فقط. (تهجئة مختلفة للقطاع),مياه معبأة,توريد,1,A-02,,,+10000000000,,yes,Test Company 2,Food and Beverage,Fictional test data only.,Bottled water,Supply
+sample-en-03,شركة تجريبية ٣,الكيماويات,"بيانات وهمية للاختبار فقط، مع فاصلة داخل النص.",منظفات صناعية;مذيبات,استشارات فنية,4,D-01,,,,,نعم,Test Company 3,Chemicals,"Fictional test data only, with a comma inside the text.",Industrial cleaners; Solvents,Technical consulting
+sample-en-04,شركة تجريبية ٤ (بدون بيانات إنجليزية),الطاقة والمياه,بيانات وهمية للاختبار فقط. لا توجد أعمدة إنجليزية لهذه الشركة.,مضخات مياه,صيانة,7,G-02,,,+10000000000,,yes,,,,,
+sample-en-05,شركة تجريبية ٥ (غير منشورة),الآلات والمعدات,بيانات وهمية. هذا الصف غير منشور ويجب ألا يظهر.,آلات,,5,E-07,,,+10000000000,,no,Test Company 5 (unpublished),Machinery & Equipment,Fictional. This row is not published and must not appear.,Machines,

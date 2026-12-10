@@ -1,0 +1,28 @@
+# Dependencies and build output
+node_modules/
+dist/
+dev-dist/
+dist-demo/
+
+# Environment files and secrets
+.env
+.env.*
+
+# Exhibitor source files must stay outside the repository (only the fictional sample is kept)
+*.csv
+!scripts/sample-exhibitors.csv
+!scripts/sample-exhibitors-en.csv
+
+# Caches and logs
+.vite/
+*.tsbuildinfo
+*.log
+npm-debug.log*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+
